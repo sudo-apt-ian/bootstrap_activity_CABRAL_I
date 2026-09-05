@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap5 Website</title>
+<link rel="stylesheet" href="assets/bootstrap5/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<style>
+
+.brand-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:26px;
+  height:26px;
+  border:2px solid var(--bs-primary);
+  border-radius:6px;
+  font-size:.8rem;
+  margin-right:.25rem;
+}
+
+.theme-btn{
+  width:38px;
+  height:38px;
+  padding:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1rem;
+}
+
+.social-btn{
+  width:38px;
+  height:38px;
+  padding:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1rem;
+}
+
+.hero{
+  background:linear-gradient(160deg, var(--bs-primary) 0%, #0a58ca 60%, #084298 100%);
+}
+
+.hero-sub{
+  max-width:640px;
+  color:rgba(255,255,255,.85);
+}
+.carousel-icon-circle{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;
+  height:40px;
+  color:#fff;
+  font-size:1.1rem;
+}
+@media (min-width:992px){
+  #pricing .col-lg-4:nth-child(2) .card{
+    transform:translateY(-10px);
+  }
+}
+#pricing .card{
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+#pricing .card:hover{
+  box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12) !important;
+  border-color: var(--bs-primary);
+}
+
+@media (min-width:992px){
+  #pricing .col-lg-4:nth-child(2) .card:hover{
+    transform:translateY(-14px);
+  }
+  #pricing .col-lg-4:not(:nth-child(2)) .card:hover{
+    transform:translateY(-6px);
+  }
+}
+#pricing .btn-outline-primary{
+  transition: background-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+
+#features .card{
+  transition: transform .2s ease, box-shadow .2s ease;
+ } 
+ #features .card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12) !important;
+}
+#pricing .btn-outline-primary:hover,
+#pricing .btn-outline-primary:focus{
+  background-color: var(--bs-primary);
+  color:#fff;
+  box-shadow: 0 .25rem .75rem rgba(13,110,253,.35);
+}
+#pricing .btn-primary:hover,
+#pricing .btn-primary:focus{
+  background-color:#0a58ca;
+  border-color:#0a58ca;
+  box-shadow: 0 .25rem .75rem rgba(13,110,253,.45);
+}
+</style>
+<body>
+ 
+<nav class="navbar navbar-expand-lg sticky-top bg-body border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#home">
+      <span class="brand-badge">B</span> Bootstrap5 Website
+    </a>
+ 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+ 
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+ 
+      <button id="themeToggle" class="btn btn-outline-secondary rounded-circle theme-btn" type="button" title="Toggle dark mode">
+        <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+ 
+<header id="home" class="hero text-center text-white">
+  <div class="container py-5">
+    <span class="badge rounded-pill bg-light text-primary-emphasis mb-3 px-3 py-2">Version 5.3.8</span>
+    <h1 class="display-5 fw-bold mb-3">Build fast, responsive sites<br>with Bootstrap</h1>
+    <p class="lead mx-auto mb-4 hero-sub">
+      Powerful, extensible, and feature-packed frontend toolkit. Build and customize with Sass,
+      utilize prebuilt grid system and components, and bring projects to life with powerful JavaScript plugins.
+    </p>
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="#features" class="btn btn-light btn-lg fw-semibold px-4">Get Started</a>
+      <a href="assets/bootstrap5/css/bootstrap.min.css" class="btn btn-outline-light btn-lg px-4" download>Download Bootstrap 5.3.8</a>
+    </div>
+  </div>
+</header>
+ 
+<section id="features" class="py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px;">
+      <h2 class="fw-bold">Powerful Features</h2>
+      <p class="text-body-secondary">Designed to give you full control over your layout and functionality.</p>
+    </div>
+ 
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Dark Mode Ready</h5>
+            <p class="card-text text-body-secondary">Built-in theme switcher using Bootstrap 5's native data-bs-theme attribute.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">100% Mobile First</h5>
+            <p class="card-text text-body-secondary">Fully fluid layout engineered to scale down seamlessly to mobile screens.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Interactive UI</h5>
+            <p class="card-text text-body-secondary">Includes dynamic feedback toasts, sliders, and form validation logic.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="pricing" class="py-5 bg-body-tertiary">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px;">
+      <h2 class="fw-bold">Flexible Pricing</h2>
+      <p class="text-body-secondary">Choose the plan that fits your business needs.</p>
+    </div>
+ 
+    <div class="row g-4 justify-content-center align-items-center">
+      <div class="col-lg-4">
+        <div class="card h-100 p-4 shadow-sm">
+          <div class="card-body">
+            <h5 class="fw-bold">Starter</h5>
+            <p class="display-6 fw-bold mb-3"><span class="text-decoration-line-through text-body-secondary">₱</span>0.00 <small class="fs-6 fw-normal text-body-secondary">/mo</small></p>
+            <ul class="list-unstyled mb-4">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> 1 Project</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Community Support</li>
+              <li class="mb-2 text-body-secondary"><i class="bi bi-x-circle"></i> Custom Domain</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-primary w-100">Sign Up Free</a>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-lg-4">
+        <div class="card h-100 p-4 shadow position-relative">
+          <span class="badge bg-primary position-absolute top-0 start-50 translate-middle px-3 py-2 rounded-pill">Most Popular</span>
+          <div class="card-body">
+            <h5 class="fw-bold text-primary">Pro Developer</h5>
+            <p class="display-6 fw-bold mb-3">₱49.00 <small class="fs-6 fw-normal text-body-secondary">/mo</small></p>
+            <ul class="list-unstyled mb-4">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Unlimited Projects</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Priority Support</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Custom Domain</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary w-100">Get Started Pro</a>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-lg-4">
+        <div class="card h-100 p-4 shadow-sm">
+          <div class="card-body">
+            <h5 class="fw-bold">Enterprise</h5>
+            <p class="display-6 fw-bold mb-3">₱109.00 <small class="fs-6 fw-normal text-body-secondary">/mo</small></p>
+            <ul class="list-unstyled mb-4">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Dedicated Server</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> 24/7 Phone Support</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> SLA Guarantee</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-primary w-100">Contact Sales</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="testimonials" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-5">What People Say</h2>
+ 
+    <div id="reviewCarousel" class="carousel slide mx-auto" style="max-width:700px;" data-bs-ride="carousel">
+      <div class="carousel-inner">
+ 
+        <div class="carousel-item active">
+          <blockquote class="blockquote fst-italic">
+            "Utilizing pre-built Bootstrap modal components significantly reduced our development sprint by two weeks."
+          </blockquote>
+          <p class="fw-bold mb-0">Samuel C. Cabral, BSIT-Networking Technology Track</p>
+          <p class="text-body-secondary">Senior Web Developer</p>
+        </div>
+ 
+        <div class="carousel-item">
+          <blockquote class="blockquote fst-italic">
+            "Adapting the grid system to mobile screens was seamless. The layout remains crisp across all viewport sizes."
+          </blockquote>
+          <p class="fw-bold mb-0">Jose Anno Catapang Jr., BSIT-Network Technology Track</p>
+          <p class="text-body-secondary">Full Stack Software Developer</p>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote fst-italic">
+            "The collapsible responsive navbar saved hours of scripting. It handles complex multi-level menus flawlessly."
+          <p class="fw-bold mb-0">Vincent C. Firmante, BSIT-Business Analytics</p>
+          <p class="text-body-secondary">AI Engineer</p>
+        </div>
+      </div>
+ 
+      <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+        <span class="carousel-icon-circle bg-dark rounded-circle" aria-hidden="true"><i class="bi bi-chevron-left"></i></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+        <span class="carousel-icon-circle bg-dark rounded-circle" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+      </button>
+ 
+      <div class="carousel-indicators position-relative mt-4">
+        <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active bg-primary" aria-current="true"></button>
+        <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1" class="bg-primary"></button>
+        <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2" class="bg-primary"></button>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="contact" class="py-5 bg-body-tertiary">
+  <div class="container" style="max-width:680px;">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Get In Touch</h2>
+      <p class="text-body-secondary">Fill out the form below to send us a live message.</p>
+    </div>
+ 
+    <form id="contactForm" class="row g-3">
+      <div class="col-md-6">
+        <label for="firstName" class="form-label">First Name</label>
+        <input type="text" class="form-control" id="firstName">
+      </div>
+      <div class="col-md-6">
+        <label for="lastName" class="form-label">Last Name</label>
+        <input type="text" class="form-control" id="lastName">
+      </div>
+      <div class="col-12">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="email" placeholder="you@example.com">
+      </div>
+      <div class="col-12">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="5"></textarea>
+      </div>
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary w-100 py-2">Submit Form</button>
+      </div>
+    </form>
+  </div>
+</section>
+ 
+<footer class="py-4 border-top bg-body-tertiary text-center">
+  <div class="container">
+    <div class="d-flex justify-content-center gap-3 mb-3">
+      <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle social-btn" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle social-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
+    </div>
+    <p class="mb-0 small text-body-secondary">&copy; 2026 SirMags. Built with Bootstrap 5.3.8</p>
+  </div>
+</footer>
+
+<script src="assets/bootstrap5/js/bootstrap.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+  var html = document.documentElement;
+  var themeToggle = document.getElementById('themeToggle');
+  var themeIcon = document.getElementById('themeIcon');
+
+  var MOON_CLASS = 'bi-moon-stars-fill';
+  var SUN_CLASS  = 'bi-brightness-low-fill';
+
+  var saved = localStorage.getItem('bs-theme');
+  if (saved === 'dark') {
+    html.setAttribute('data-bs-theme', 'dark');
+    themeIcon.classList.remove(MOON_CLASS);
+    themeIcon.classList.add(SUN_CLASS);
+  } else {
+    themeIcon.classList.add(MOON_CLASS);
+  }
+
+  themeToggle.addEventListener('click', function () {
+    var isDark = html.getAttribute('data-bs-theme') === 'dark';
+    var next = isDark ? 'light' : 'dark';
+    html.setAttribute('data-bs-theme', next);
+    themeIcon.classList.toggle(SUN_CLASS, next === 'dark');
+    themeIcon.classList.toggle(MOON_CLASS, next === 'light');
+    localStorage.setItem('bs-theme', next);
+  });
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    alert('Thanks! Your message has been submitted.');
+    form.reset();
+  });
+
+});
+</script>
+</body>
+</html>
